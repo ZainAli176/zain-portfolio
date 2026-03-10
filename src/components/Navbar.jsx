@@ -110,8 +110,7 @@ export default function Navbar() {
                     transition: "color 0.2s",
                   }}
                 >
-                  {link.label}
-                  ]{" "}
+                  {link.label}{" "}
                   <span
                     style={{
                       position: "absolute",

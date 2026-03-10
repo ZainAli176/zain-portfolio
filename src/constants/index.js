@@ -40,7 +40,7 @@ export const EXPERIENCE = [
     role: "Frontend Developer Intern",
     company: "Osso AI",
     url: "https://osso-ai.com",
-    period: "Sep 2024 – Present",
+    period: "Sep 2025 – Present",
     duration: "6 months",
     bullets: [
       "Developed and maintained responsive UIs using Next.js, TypeScript, and Tailwind CSS.",
